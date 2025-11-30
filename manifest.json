@@ -1,0 +1,20 @@
+{
+  "manifest_version": 3,
+  "name": "YouTube Music Minimalist Redesign",
+  "version": "1.0.0",
+  "description": "A minimalist redesign for YouTube Music with smooth animations.",
+  "permissions": ["storage"],
+  "host_permissions": ["https://music.youtube.com/*"],
+  "action": {
+    "default_popup": "src/popup/popup.html",
+    "default_title": "YTM Redesign Settings"
+  },
+  "content_scripts": [
+    {
+      "matches": ["https://music.youtube.com/*"],
+      "css": ["src/styles.css"],
+      "js": ["src/content.js"],
+      "run_at": "document_start"
+    }
+  ]
+}

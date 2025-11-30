@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+  <link rel="stylesheet" href="popup.css">
+</head>
+
+<body>
+  <div class="container">
+    <h1>YTM Redesign</h1>
+    <div class="toggle-container">
+      <span>Enable Redesign</span>
+      <label class="switch">
+        <input type="checkbox" id="toggleRedesign" checked>
+        <span class="slider round"></span>
+      </label>
+    </div>
+
+    <div class="control-group">
+      <label for="themeSelect">Theme</label>
+      <select id="themeSelect">
+        <option value="default">Default (Dark)</option>
+        <option value="ocean">Ocean</option>
+        <option value="midnight">Midnight</option>
+        <option value="sunset">Sunset</option>
+      </select>
+    </div>
+
+    <div class="toggle-container">
+      <span>Enhanced Spacing</span>
+      <label class="switch">
+        <input type="checkbox" id="toggleSpacing">
+        <span class="slider round"></span>
+      </label>
+    </div>
+
+    <p class="status">Refresh page to see changes fully.</p>
+  </div>
+  <script src="popup.js"></script>
+</body>
+
+</html>

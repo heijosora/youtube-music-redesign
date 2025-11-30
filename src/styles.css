@@ -1,0 +1,296 @@
+html.ytm-minimalist-redesign {
+  --ytm-redesign-bg: #0a0a0a;
+  --ytm-redesign-surface: #161616;
+  --ytm-redesign-surface-hover: #222222;
+  --ytm-redesign-accent: #ff0033;
+  --ytm-redesign-text-primary: #ffffff;
+  --ytm-redesign-text-secondary: #aaaaaa;
+  --ytm-redesign-radius-lg: 24px;
+  --ytm-redesign-radius-md: 16px;
+  --ytm-redesign-radius-sm: 8px;
+  --ytm-redesign-transition: cubic-bezier(0.2, 0.8, 0.2, 1);
+  --ytm-glass-bg: rgba(20, 20, 20, 0.8);
+  --ytm-glass-border: rgba(255, 255, 255, 0.05);
+  --ytm-glass-blur: 20px;
+}
+
+html.ytm-theme-ocean {
+  --ytm-redesign-bg: #001219;
+  --ytm-redesign-surface: #002838;
+  --ytm-redesign-surface-hover: #003e57;
+  --ytm-redesign-accent: #00d4ff;
+  --ytm-glass-bg: rgba(0, 18, 25, 0.8);
+}
+
+html.ytm-theme-midnight {
+  --ytm-redesign-bg: #020210;
+  --ytm-redesign-surface: #0a0a2e;
+  --ytm-redesign-surface-hover: #151540;
+  --ytm-redesign-accent: #7b61ff;
+  --ytm-glass-bg: rgba(2, 2, 16, 0.8);
+}
+
+html.ytm-theme-sunset {
+  --ytm-redesign-bg: #1a0505;
+  --ytm-redesign-surface: #2e0a0a;
+  --ytm-redesign-surface-hover: #420f0f;
+  --ytm-redesign-accent: #ff6b00;
+  --ytm-glass-bg: rgba(26, 5, 5, 0.8);
+}
+
+html.ytm-spacing-enhanced ytmusic-two-row-item-renderer {
+  margin-bottom: 32px !important;
+}
+
+html.ytm-spacing-enhanced ytmusic-responsive-list-item-renderer {
+  padding: 16px 0 !important;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.03);
+}
+
+html.ytm-spacing-enhanced #contents.ytmusic-section-list-renderer {
+  gap: 40px !important;
+}
+
+html.ytm-spacing-enhanced ytmusic-carousel-shelf-renderer {
+  margin-bottom: 40px !important;
+}
+
+html.ytm-minimalist-redesign body {
+  background-color: var(--ytm-redesign-bg) !important;
+  font-family: 'Segoe UI Light', 'Inter', 'Roboto', sans-serif !important;
+  font-weight: 300 !important;
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+}
+
+html.ytm-minimalist-redesign ::-webkit-scrollbar {
+  width: 8px;
+}
+
+html.ytm-minimalist-redesign ::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+html.ytm-minimalist-redesign ::-webkit-scrollbar-thumb {
+  background: #333;
+  border-radius: 4px;
+}
+
+html.ytm-minimalist-redesign ::-webkit-scrollbar-thumb:hover {
+  background: #555;
+}
+
+html.ytm-minimalist-redesign ytmusic-player-bar {
+  background: var(--ytm-glass-bg) !important;
+  backdrop-filter: blur(var(--ytm-glass-blur)) !important;
+  -webkit-backdrop-filter: blur(var(--ytm-glass-blur)) !important;
+  border-top: 1px solid var(--ytm-glass-border) !important;
+  bottom: 20px !important;
+  left: 20px !important;
+  right: 20px !important;
+  width: auto !important;
+  border-radius: var(--ytm-redesign-radius-lg) !important;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.5) !important;
+  transition: transform 0.4s var(--ytm-redesign-transition) !important;
+  z-index: 2000 !important;
+}
+
+html.ytm-minimalist-redesign ytmusic-player-bar:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 15px 40px rgba(0, 0, 0, 0.6) !important;
+}
+
+html.ytm-minimalist-redesign #progress-bar.ytmusic-player-bar {
+  position: absolute !important;
+  top: -2px !important;
+  left: 20px !important;
+  right: 20px !important;
+  width: calc(100% - 40px) !important;
+}
+
+html.ytm-minimalist-redesign tp-yt-paper-slider#progress-bar {
+  --paper-slider-active-color: var(--ytm-redesign-accent) !important;
+  --paper-slider-knob-color: var(--ytm-redesign-accent) !important;
+  --paper-slider-container-color: rgba(255, 255, 255, 0.1) !important;
+}
+
+html.ytm-minimalist-redesign .image.ytmusic-player-bar {
+  border-radius: var(--ytm-redesign-radius-sm) !important;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.3);
+  transition: transform 0.3s var(--ytm-redesign-transition);
+}
+
+html.ytm-minimalist-redesign .image.ytmusic-player-bar:hover {
+  transform: scale(1.05);
+}
+
+html.ytm-minimalist-redesign ytmusic-app-layout>[slot="nav-bar"] {
+  background: transparent !important;
+  border-right: none !important;
+}
+
+html.ytm-minimalist-redesign ytmusic-guide-renderer {
+  background: transparent !important;
+}
+
+html.ytm-minimalist-redesign ytmusic-guide-entry-renderer {
+  border-radius: var(--ytm-redesign-radius-md) !important;
+  margin: 4px 12px !important;
+  transition: background 0.2s var(--ytm-redesign-transition), transform 0.2s var(--ytm-redesign-transition) !important;
+}
+
+html.ytm-minimalist-redesign ytmusic-guide-entry-renderer:hover {
+  background-color: var(--ytm-redesign-surface-hover) !important;
+  transform: translateX(5px);
+}
+
+html.ytm-minimalist-redesign ytmusic-guide-entry-renderer[active] {
+  background-color: var(--ytm-redesign-surface) !important;
+  color: var(--ytm-redesign-accent) !important;
+  font-weight: 700 !important;
+}
+
+html.ytm-minimalist-redesign #background.ytmusic-browse-response {
+  background: linear-gradient(to bottom, #1a1a1a, var(--ytm-redesign-bg)) !important;
+  opacity: 1 !important;
+}
+
+html.ytm-minimalist-redesign ytmusic-two-row-item-renderer,
+html.ytm-minimalist-redesign ytmusic-responsive-list-item-renderer {
+  transition: transform 0.3s var(--ytm-redesign-transition), opacity 0.3s ease !important;
+}
+
+html.ytm-minimalist-redesign ytmusic-two-row-item-renderer:hover {
+  transform: scale(1.02) translateY(-5px);
+  z-index: 10;
+}
+
+html.ytm-minimalist-redesign .image-wrapper.ytmusic-two-row-item-renderer {
+  border-radius: var(--ytm-redesign-radius-md) !important;
+  overflow: hidden !important;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.3) !important;
+}
+
+html.ytm-minimalist-redesign .play-button.ytmusic-two-row-item-renderer {
+  background: rgba(0, 0, 0, 0.6) !important;
+  backdrop-filter: blur(5px);
+  border-radius: 50%;
+  transition: opacity 0.3s var(--ytm-redesign-transition), transform 0.3s var(--ytm-redesign-transition) !important;
+}
+
+html.ytm-minimalist-redesign .title.ytmusic-two-row-item-renderer {
+  font-weight: 600 !important;
+  margin-top: 12px !important;
+}
+
+@keyframes fadeInSlideUp {
+  0% {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+
+  100% {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+html.ytm-minimalist-redesign ytmusic-two-row-item-renderer {
+  animation: fadeInSlideUp 0.6s var(--ytm-redesign-transition) backwards;
+}
+
+html.ytm-minimalist-redesign ytmusic-two-row-item-renderer:nth-child(1) {
+  animation-delay: 0.1s;
+}
+
+html.ytm-minimalist-redesign ytmusic-two-row-item-renderer:nth-child(2) {
+  animation-delay: 0.15s;
+}
+
+html.ytm-minimalist-redesign ytmusic-two-row-item-renderer:nth-child(3) {
+  animation-delay: 0.2s;
+}
+
+html.ytm-minimalist-redesign ytmusic-two-row-item-renderer:nth-child(4) {
+  animation-delay: 0.25s;
+}
+
+html.ytm-minimalist-redesign ytmusic-two-row-item-renderer:nth-child(5) {
+  animation-delay: 0.3s;
+}
+
+html.ytm-minimalist-redesign ytmusic-two-row-item-renderer:nth-child(6) {
+  animation-delay: 0.35s;
+}
+
+html.ytm-minimalist-redesign ytmusic-search-box {
+  border-radius: var(--ytm-redesign-radius-lg) !important;
+  background: var(--ytm-redesign-surface) !important;
+  border: 1px solid transparent;
+  transition: all 0.3s var(--ytm-redesign-transition) !important;
+}
+
+html.ytm-minimalist-redesign ytmusic-search-box:focus-within {
+  background: #000 !important;
+  border-color: var(--ytm-redesign-accent) !important;
+  box-shadow: 0 0 0 2px rgba(255, 0, 51, 0.2);
+}
+
+html.ytm-minimalist-redesign ytmusic-chip-cloud-chip-renderer {
+  margin-right: 12px !important;
+  background: transparent !important;
+  border: none !important;
+}
+
+html.ytm-minimalist-redesign ytmusic-chip-cloud-chip-renderer a.ytmusic-chip-cloud-chip-renderer {
+  display: flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  height: 40px !important;
+  padding: 0 20px !important;
+  border-radius: 20px !important;
+  background: var(--ytm-redesign-surface) !important;
+  border: 1px solid rgba(255, 255, 255, 0.05) !important;
+  transition: all 0.2s var(--ytm-redesign-transition) !important;
+  box-sizing: border-box !important;
+}
+
+html.ytm-minimalist-redesign ytmusic-chip-cloud-chip-renderer:hover a.ytmusic-chip-cloud-chip-renderer {
+  background: var(--ytm-redesign-surface-hover) !important;
+  transform: translateY(-2px);
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.3);
+  border-color: rgba(255, 255, 255, 0.1) !important;
+}
+
+html.ytm-minimalist-redesign ytmusic-chip-cloud-chip-renderer[aria-selected="true"] a.ytmusic-chip-cloud-chip-renderer {
+  background: var(--ytm-redesign-accent) !important;
+  color: white !important;
+  border-color: var(--ytm-redesign-accent) !important;
+  box-shadow: 0 4px 16px rgba(255, 0, 51, 0.3);
+}
+
+html.ytm-minimalist-redesign ytmusic-chip-cloud-chip-renderer yt-formatted-string {
+  font-family: 'Segoe UI', sans-serif !important;
+  font-weight: 500 !important;
+  font-size: 14px !important;
+  letter-spacing: 0.5px !important;
+  color: var(--ytm-redesign-text-primary) !important;
+}
+
+html.ytm-minimalist-redesign ytmusic-chip-cloud-chip-renderer[aria-selected="true"] yt-formatted-string {
+  color: #fff !important;
+}
+
+html.ytm-minimalist-redesign .ytmusic-section-list-renderer #contents.ytmusic-section-list-renderer>.ytmusic-section-list-renderer:last-child {
+  padding-bottom: 120px !important;
+}
+
+html.ytm-minimalist-redesign ytmusic-logo {
+  filter: brightness(1.2);
+}
+
+html.ytm-minimalist-redesign .description.ytmusic-description-shelf-renderer {
+  font-size: 1.1rem !important;
+  line-height: 1.6 !important;
+  color: #ddd !important;
+}
